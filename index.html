@@ -1,167 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
-<meta name="description" content="وب‌سایت رسمی بازی استراتژیک WORLD WAR">
-<title>WORLD WAR | Official Website</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a0d">
+<meta name="description" content="وب‌سایت رسمی بازی استراتژیک WORLD WAR؛ جهانی از استراتژی و تصمیم‌گیری.">
+<title>WORLD WAR | وب‌سایت رسمی</title>
 <style>
+:root{--bg:#08090c;--panel:#111319;--gold:#d8b46a;--gold2:#f2d89b;--muted:#a9abb3;--line:rgba(216,180,106,.22)}
 *{box-sizing:border-box}
-body{
- margin:0;
- background:#090909;
- color:#eee;
- font-family:Tahoma,Arial,sans-serif;
- line-height:1.9;
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f5f2eb;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px clamp(18px,6vw,82px);background:rgba(8,9,12,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{font-size:clamp(19px,3vw,26px);font-weight:900;letter-spacing:3px;color:var(--gold2);white-space:nowrap}
+.nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,30px);color:#d1d1d1;font-size:13px}
+.nav a:hover{color:var(--gold2)}
+.lang-btn,.outline-btn,.gold-btn{border:1px solid rgba(216,180,106,.55);border-radius:999px;padding:9px 17px;background:rgba(216,180,106,.08);color:var(--gold2);cursor:pointer}
+.hero{position:relative;min-height:min(760px,88vh);display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:#101116}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,7,10,.98) 0%,rgba(6,7,10,.88) 33%,rgba(6,7,10,.18) 72%,rgba(6,7,10,.05) 100%),linear-gradient(0deg,rgba(6,7,10,.72),transparent 40%);z-index:1}
+.hero-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 36%;opacity:.94}
+.hero-content{position:relative;z-index:2;width:min(620px,88%);margin-inline-start:clamp(22px,8vw,120px);padding:90px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:12px;letter-spacing:2px}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font-size:clamp(48px,9vw,92px);line-height:1.12;letter-spacing:4px;color:var(--gold2);margin:18px 0;text-shadow:0 8px 40px #000}
+.hero h2{font-size:clamp(18px,3vw,25px);font-weight:500;color:#fff;margin:12px 0}
+.hero p{color:#d0d0d0;max-width:510px;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.gold-btn{background:linear-gradient(135deg,#f0d493,#b98a3e);color:#17130b;font-weight:bold;border:0;padding:12px 22px;box-shadow:0 8px 30px rgba(216,180,106,.18)}
+.outline-btn{padding:11px 20px}
+.section{width:min(1120px,88%);margin:auto;padding:82px 0}
+.section-kicker{color:var(--gold);font-size:11px;letter-spacing:3px}
+.section-title{font-size:clamp(25px,4vw,36px);color:var(--gold2);margin:8px 0 12px}
+.section-lead{max-width:760px;color:#b9bbc2;margin:0}
+.gold-rule{width:72px;height:2px;background:linear-gradient(90deg,var(--gold2),transparent);margin:17px 0 28px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.feature{position:relative;overflow:hidden;background:linear-gradient(145deg,#171a22,#0e1015);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s}
+.feature:hover{transform:translateY(-5px);border-color:rgba(242,216,155,.6)}
+.feature-num{font-size:12px;color:var(--gold);letter-spacing:2px}
+.feature h3{color:#f2d89b;margin:10px 0 5px;font-size:18px}
+.feature p{color:#aeb0b7;font-size:13px;margin:0}
+.creator-wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:radial-gradient(circle at 85% 20%,rgba(216,180,106,.12),transparent 42%),#101218;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,52px)}
+.creator-mark{width:100%;aspect-ratio:1.25;display:grid;place-items:center;border-radius:18px;background:linear-gradient(145deg,#1d2029,#0b0c10);border:1px solid var(--line);color:var(--gold2);font-size:clamp(30px,6vw,58px);font-weight:900;letter-spacing:4px}
+.creator-name{font-size:clamp(24px,4vw,34px);font-weight:bold;color:#fff;margin:8px 0}
+.creator-role{color:var(--gold);font-size:13px}
+.creator-copy{color:#b8bac1;font-size:14px}
+.channel{margin-top:30px;padding:42px 25px;text-align:center;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,#17130d,#101116)}
+.channel h2{color:var(--gold2);margin:0 0 8px}
+.channel p{color:#b8bac1;margin:0}
+.channel-link{display:inline-block;margin-top:18px;padding:10px 24px;border-radius:999px;background:var(--gold2);color:#15110a;font-weight:bold}
+footer{padding:25px;text-align:center;color:#777;font-size:12px;border-top:1px solid var(--line)}
+footer strong{color:var(--gold)}
+@media(max-width:760px){
+ .nav{display:none}
+ .hero{min-height:720px;align-items:flex-end}
+ .hero:before{background:linear-gradient(0deg,rgba(5,6,9,.98) 0%,rgba(5,6,9,.86) 38%,rgba(5,6,9,.12) 100%)}
+ .hero-art{object-position:58% top}
+ .hero-content{margin:0 auto;width:88%;padding:260px 0 55px}
+ .feature-grid{grid-template-columns:1fr}
+ .creator-wrap{grid-template-columns:1fr}
+ .creator-mark{aspect-ratio:2.1}
 }
-:root{--gold:#d5ae60;--muted:#aaa}
-header{
- padding:20px 7%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- border-bottom:1px solid #292319;
- background:#0d0d0d;
-}
-.logo{color:var(--gold);font-size:23px;font-weight:bold;letter-spacing:2px}
-button{
- background:#171717;color:var(--gold);
- border:1px solid #8e713d;
- padding:9px 16px;border-radius:7px;
- cursor:pointer;font-size:14px
-}
-.hero{
- min-height:490px;padding:90px 8%;
- display:flex;flex-direction:column;
- justify-content:center;align-items:center;
- text-align:center;
- background:radial-gradient(ellipse at center,#342719 0%,#15110c 35%,#090909 75%);
- border-bottom:1px solid #40311c;
-}
-.hero h1{
- font-size:clamp(43px,10vw,76px);
- color:var(--gold);margin:0;
- letter-spacing:4px;
-}
-.hero h2{font-size:20px;color:#ddd;font-weight:normal}
-.hero p{max-width:650px;color:#bbb}
-.tag{color:var(--gold);letter-spacing:3px;font-size:12px}
-section{padding:65px 8%;max-width:1100px;margin:auto}
-h2.title{color:var(--gold);font-size:27px}
-.line{width:65px;height:2px;background:var(--gold)}
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:18px;margin-top:25px
-}
-.card{
- background:#121212;border:1px solid #332a1d;
- border-radius:12px;padding:22px;
-}
-.card h3{color:var(--gold)}
-.card p{color:#aaa;font-size:14px}
-.about{color:#c6c6c6;max-width:800px}
-.channel{
- text-align:center;background:#15120d;
- border-top:1px solid #40311c;
- border-bottom:1px solid #40311c;
- padding:45px 20px;
-}
-.channel a{
- display:inline-block;margin-top:12px;
- color:#0b0b0b;background:var(--gold);
- padding:10px 24px;border-radius:7px;
- text-decoration:none;font-weight:bold;
-}
-footer{
- padding:25px;text-align:center;
- color:#777;font-size:12px;
-}
-[dir="ltr"]{text-align:left}
-[dir="ltr"] header,[dir="ltr"] .hero,[dir="ltr"] section,[dir="ltr"] .channel,[dir="ltr"] footer{text-align:left}
-[dir="ltr"] .line{margin-left:0}
+[dir="ltr"] .hero-content{text-align:left}
+[dir="ltr"] .section{text-align:left}
+[dir="ltr"] .gold-rule{margin-left:0;margin-right:auto}
+[dir="ltr"] .creator-wrap{text-align:left}
 </style>
 </head>
-
 <body>
-<header>
- <div class="logo">WORLD WAR</div>
- <button onclick="changeLanguage()" id="langBtn">English</button>
+<header class="site-header">
+  <a class="brand" href="#">WORLD WAR</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#about" data-fa="درباره بازی" data-en="About">درباره بازی</a>
+    <a href="#features" data-fa="جزئیات بازی" data-en="Details">جزئیات بازی</a>
+    <a href="#creator" data-fa="سازنده" data-en="Creator">سازنده</a>
+    <a href="#channel" data-fa="کانال رسمی" data-en="Official channel">کانال رسمی</a>
+  </nav>
+  <button class="lang-btn" onclick="changeLanguage()" id="langBtn">English</button>
 </header>
 
 <main>
-<div class="hero">
- <div class="tag" data-fa="وب‌سایت رسمی بازی" data-en="OFFICIAL GAME WEBSITE">وب‌سایت رسمی بازی</div>
- <h1>WORLD WAR</h1>
- <h2 data-fa="جهانی از استراتژی و تصمیم‌گیری" data-en="A World of Strategy and Decisions">جهانی از استراتژی و تصمیم‌گیری</h2>
- <p data-fa="به دنیای WORLD WAR خوش آمدید؛ یک بازی استراتژیک با محوریت نقشه جهان، کشورها و تصمیم‌های راهبردی." data-en="Welcome to WORLD WAR; a strategy game centered around the world map, countries and strategic decisions.">
- به دنیای WORLD WAR خوش آمدید؛ یک بازی استراتژیک با محوریت نقشه جهان، کشورها و تصمیم‌های راهبردی.
- </p>
-</div>
-
-<section>
- <h2 class="title" data-fa="درباره بازی" data-en="ABOUT THE GAME">درباره بازی</h2>
- <div class="line"></div>
- <p class="about" data-fa="WORLD WAR یک بازی استراتژیک است که بازیکنان را وارد فضایی مبتنی بر مدیریت کشورها، برنامه‌ریزی و رقابت در نقشه جهان می‌کند. هدف این پروژه ارائه تجربه‌ای جذاب از دنیای بازی‌های استراتژیک است."
- data-en="WORLD WAR is a strategy game that brings players into a world of country management, planning and competition across a world map. The project aims to deliver an engaging strategy gaming experience.">
- WORLD WAR یک بازی استراتژیک است که بازیکنان را وارد فضایی مبتنی بر مدیریت کشورها، برنامه‌ریزی و رقابت در نقشه جهان می‌کند. هدف این پروژه ارائه تجربه‌ای جذاب از دنیای بازی‌های استراتژیک است.
- </p>
+<section class="hero" aria-label="WORLD WAR introduction">
+  <img class="hero-art" src="hero-soldier.png" alt="شخصیت خیالی بازی WORLD WAR در حال خوش‌آمدگویی">
+  <div class="hero-content">
+    <div class="eyebrow" data-fa="وب‌سایت رسمی بازی" data-en="OFFICIAL GAME WEBSITE">وب‌سایت رسمی بازی</div>
+    <h1>WORLD WAR</h1>
+    <h2 data-fa="جهانی از استراتژی و تصمیم‌گیری" data-en="A World of Strategy and Decisions">جهانی از استراتژی و تصمیم‌گیری</h2>
+    <p data-fa="به دنیای WORLD WAR خوش آمدید؛ یک بازی استراتژیک با محوریت نقشه جهان، کشورها و تصمیم‌های راهبردی." data-en="Welcome to WORLD WAR, a strategy game centered on the world map, countries and meaningful strategic decisions.">به دنیای WORLD WAR خوش آمدید؛ یک بازی استراتژیک با محوریت نقشه جهان، کشورها و تصمیم‌های راهبردی.</p>
+    <div class="actions">
+      <a class="gold-btn" href="#about" data-fa="مشاهده جزئیات بازی" data-en="Explore game details">مشاهده جزئیات بازی</a>
+      <a class="outline-btn" href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener" data-fa="کانال رسمی روبیکا" data-en="Official Rubika channel">کانال رسمی روبیکا</a>
+    </div>
+  </div>
 </section>
 
-<section>
- <h2 class="title" data-fa="ویژگی‌های بازی" data-en="GAME FEATURES">ویژگی‌های بازی</h2>
- <div class="line"></div>
- <div class="cards">
-  <div class="card">
-   <h3 data-fa="نقشه جهان" data-en="WORLD MAP">نقشه جهان</h3>
-   <p data-fa="تجربه استراتژیک در بستر نقشه کشورهای جهان." data-en="A strategic experience across the world map.">تجربه استراتژیک در بستر نقشه کشورهای جهان.</p>
-  </div>
-  <div class="card">
-   <h3 data-fa="مدیریت کشورها" data-en="COUNTRY MANAGEMENT">مدیریت کشورها</h3>
-   <p data-fa="برنامه‌ریزی و تصمیم‌گیری برای پیشبرد بازی." data-en="Planning and decision-making to advance your game.">برنامه‌ریزی و تصمیم‌گیری برای پیشبرد بازی.</p>
-  </div>
-  <div class="card">
-   <h3 data-fa="رقابت استراتژیک" data-en="STRATEGIC COMPETITION">رقابت استراتژیک</h3>
-   <p data-fa="ساخت مسیر خود با انتخاب‌های هوشمندانه." data-en="Shape your path through strategic choices.">ساخت مسیر خود با انتخاب‌های هوشمندانه.</p>
-  </div>
- </div>
+<section class="section" id="about">
+  <div class="section-kicker" data-fa="به دنیای بازی خوش آمدید" data-en="WELCOME TO THE GAME">به دنیای بازی خوش آمدید</div>
+  <h2 class="section-title" data-fa="درباره WORLD WAR" data-en="ABOUT WORLD WAR">درباره WORLD WAR</h2>
+  <div class="gold-rule"></div>
+  <p class="section-lead" data-fa="WORLD WAR یک بازی استراتژیک است که بازیکنان را وارد فضایی مبتنی بر مدیریت کشورها، برنامه‌ریزی و رقابت در نقشه جهان می‌کند. هدف این پروژه ارائه تجربه‌ای جذاب از دنیای بازی‌های استراتژیک است." data-en="WORLD WAR is a strategy game built around country management, planning and competition across a world map. The project aims to deliver an engaging strategy gaming experience.">WORLD WAR یک بازی استراتژیک است که بازیکنان را وارد فضایی مبتنی بر مدیریت کشورها، برنامه‌ریزی و رقابت در نقشه جهان می‌کند. هدف این پروژه ارائه تجربه‌ای جذاب از دنیای بازی‌های استراتژیک است.</p>
 </section>
 
-<div class="channel">
- <h2 class="title" data-fa="کانال رسمی روبیکا" data-en="OFFICIAL RUBIKA CHANNEL">کانال رسمی روبیکا</h2>
- <p data-fa="برای دنبال کردن اخبار و اطلاعیه‌های رسمی بازی همراه ما باشید." data-en="Follow our official channel for game news and announcements.">
- برای دنبال کردن اخبار و اطلاعیه‌های رسمی بازی همراه ما باشید.
- </p>
- <a href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener"> @Worldwar_rasmi </a>
-</div>
+<section class="section" id="features">
+  <div class="section-kicker" data-fa="جزئیات و امکانات" data-en="DETAILS & FEATURES">جزئیات و امکانات</div>
+  <h2 class="section-title" data-fa="ویژگی‌های بازی" data-en="GAME FEATURES">ویژگی‌های بازی</h2>
+  <div class="gold-rule"></div>
+  <div class="feature-grid">
+    <article class="feature"><div class="feature-num">01 / MAP</div><h3 data-fa="نقشه جهان" data-en="World map">نقشه جهان</h3><p data-fa="تجربه استراتژیک در بستر نقشه کشورهای جهان." data-en="A strategic experience across the world map.">تجربه استراتژیک در بستر نقشه کشورهای جهان.</p></article>
+    <article class="feature"><div class="feature-num">02 / CONTROL</div><h3 data-fa="مدیریت کشورها" data-en="Country management">مدیریت کشورها</h3><p data-fa="برنامه‌ریزی و تصمیم‌گیری برای پیشبرد بازی." data-en="Plan and make decisions to advance your game.">برنامه‌ریزی و تصمیم‌گیری برای پیشبرد بازی.</p></article>
+    <article class="feature"><div class="feature-num">03 / STRATEGY</div><h3 data-fa="رقابت استراتژیک" data-en="Strategic competition">رقابت استراتژیک</h3><p data-fa="ساخت مسیر خود با انتخاب‌های هوشمندانه." data-en="Shape your path through thoughtful strategic choices.">ساخت مسیر خود با انتخاب‌های هوشمندانه.</p></article>
+  </div>
+</section>
 
-<section>
- <h2 class="title" data-fa="ارتباط با ما" data-en="CONTACT US">ارتباط با ما</h2>
- <div class="line"></div>
- <p data-fa="برای اطلاع از اخبار، اطلاعیه‌ها و ارتباط با مجموعه WORLD WAR از کانال رسمی روبیکا استفاده کنید."
- data-en="For news, announcements and updates, follow the official WORLD WAR Rubika channel.">
- برای اطلاع از اخبار، اطلاعیه‌ها و ارتباط با مجموعه WORLD WAR از کانال رسمی روبیکا استفاده کنید.
- </p>
+<section class="section" id="creator">
+  <div class="creator-wrap">
+    <div>
+      <div class="section-kicker" data-fa="پشت پروژه" data-en="BEHIND THE PROJECT">پشت پروژه</div>
+      <h2 class="section-title" data-fa="سازنده بازی" data-en="GAME CREATOR">سازنده بازی</h2>
+      <div class="creator-name">شایان شملی</div>
+      <div class="creator-role">SHAYAN SHAMLI</div>
+      <p class="creator-copy" data-fa="WORLD WAR با تمرکز بر ساخت تجربه‌ای استراتژیک و ارائه جهانی از تصمیم‌گیری و مدیریت کشورها توسعه داده می‌شود." data-en="WORLD WAR is developed with a focus on a strategy experience built around decision-making and country management.">WORLD WAR با تمرکز بر ساخت تجربه‌ای استراتژیک و ارائه جهانی از تصمیم‌گیری و مدیریت کشورها توسعه داده می‌شود.</p>
+    </div>
+    <div class="creator-mark" aria-label="WORLD WAR">WW</div>
+  </div>
+  <div class="channel" id="channel">
+    <h2 data-fa="کانال رسمی روبیکا" data-en="OFFICIAL RUBIKA CHANNEL">کانال رسمی روبیکا</h2>
+    <p data-fa="برای دنبال کردن اخبار و اطلاعیه‌های رسمی بازی همراه ما باشید." data-en="Follow the official channel for game news and announcements.">برای دنبال کردن اخبار و اطلاعیه‌های رسمی بازی همراه ما باشید.</p>
+    <a class="channel-link" href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener">@Worldwar_rasmi</a>
+  </div>
 </section>
 </main>
-
-<footer>
- © 2026 WORLD WAR. All Rights Reserved.
-</footer>
-
+<footer>© 2026 <strong>WORLD WAR</strong> · <span data-fa="تمام حقوق محفوظ است." data-en="All rights reserved.">تمام حقوق محفوظ است.</span></footer>
 <script>
 let english=false;
 function changeLanguage(){
- english=!english;
- document.documentElement.lang=english?'en':'fa';
- document.documentElement.dir=english?'ltr':'rtl';
- document.getElementById('langBtn').textContent=english?'فارسی':'English';
- document.querySelectorAll('[data-fa]').forEach(el=>{
-  el.textContent=english?el.dataset.en:el.dataset.fa;
- });
+  english=!english;
+  document.documentElement.lang=english?'en':'fa';
+  document.documentElement.dir=english?'ltr':'rtl';
+  document.getElementById('langBtn').textContent=english?'فارسی':'English';
+  document.querySelectorAll('[data-fa][data-en]').forEach(el=>{
+    el.textContent=english?el.dataset.en:el.dataset.fa;
+  });
 }
 </script>
 </body>
