@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="وب‌سایت رسمی بازی استراتژیک WORLD WAR">
+<title>WORLD WAR | Official Website</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#090909;
+ color:#eee;
+ font-family:Tahoma,Arial,sans-serif;
+ line-height:1.9;
+}
+:root{--gold:#d5ae60;--muted:#aaa}
+header{
+ padding:20px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #292319;
+ background:#0d0d0d;
+}
+.logo{color:var(--gold);font-size:23px;font-weight:bold;letter-spacing:2px}
+button{
+ background:#171717;color:var(--gold);
+ border:1px solid #8e713d;
+ padding:9px 16px;border-radius:7px;
+ cursor:pointer;font-size:14px
+}
+.hero{
+ min-height:490px;padding:90px 8%;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ text-align:center;
+ background:radial-gradient(ellipse at center,#342719 0%,#15110c 35%,#090909 75%);
+ border-bottom:1px solid #40311c;
+}
+.hero h1{
+ font-size:clamp(43px,10vw,76px);
+ color:var(--gold);margin:0;
+ letter-spacing:4px;
+}
+.hero h2{font-size:20px;color:#ddd;font-weight:normal}
+.hero p{max-width:650px;color:#bbb}
+.tag{color:var(--gold);letter-spacing:3px;font-size:12px}
+section{padding:65px 8%;max-width:1100px;margin:auto}
+h2.title{color:var(--gold);font-size:27px}
+.line{width:65px;height:2px;background:var(--gold)}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:18px;margin-top:25px
+}
+.card{
+ background:#121212;border:1px solid #332a1d;
+ border-radius:12px;padding:22px;
+}
+.card h3{color:var(--gold)}
+.card p{color:#aaa;font-size:14px}
+.about{color:#c6c6c6;max-width:800px}
+.channel{
+ text-align:center;background:#15120d;
+ border-top:1px solid #40311c;
+ border-bottom:1px solid #40311c;
+ padding:45px 20px;
+}
+.channel a{
+ display:inline-block;margin-top:12px;
+ color:#0b0b0b;background:var(--gold);
+ padding:10px 24px;border-radius:7px;
+ text-decoration:none;font-weight:bold;
+}
+footer{
+ padding:25px;text-align:center;
+ color:#777;font-size:12px;
+}
+[dir="ltr"]{text-align:left}
+[dir="ltr"] header,[dir="ltr"] .hero,[dir="ltr"] section,[dir="ltr"] .channel,[dir="ltr"] footer{text-align:left}
+[dir="ltr"] .line{margin-left:0}
+</style>
+</head>
+
+<body>
+<header>
+ <div class="logo">WORLD WAR</div>
+ <button onclick="changeLanguage()" id="langBtn">English</button>
+</header>
+
+<main>
+<div class="hero">
+ <div class="tag" data-fa="وب‌سایت رسمی بازی" data-en="OFFICIAL GAME WEBSITE">وب‌سایت رسمی بازی</div>
+ <h1>WORLD WAR</h1>
+ <h2 data-fa="جهانی از استراتژی و تصمیم‌گیری" data-en="A World of Strategy and Decisions">جهانی از استراتژی و تصمیم‌گیری</h2>
+ <p data-fa="به دنیای WORLD WAR خوش آمدید؛ یک بازی استراتژیک با محوریت نقشه جهان، کشورها و تصمیم‌های راهبردی." data-en="Welcome to WORLD WAR; a strategy game centered around the world map, countries and strategic decisions.">
+ به دنیای WORLD WAR خوش آمدید؛ یک بازی استراتژیک با محوریت نقشه جهان، کشورها و تصمیم‌های راهبردی.
+ </p>
+</div>
+
+<section>
+ <h2 class="title" data-fa="درباره بازی" data-en="ABOUT THE GAME">درباره بازی</h2>
+ <div class="line"></div>
+ <p class="about" data-fa="WORLD WAR یک بازی استراتژیک است که بازیکنان را وارد فضایی مبتنی بر مدیریت کشورها، برنامه‌ریزی و رقابت در نقشه جهان می‌کند. هدف این پروژه ارائه تجربه‌ای جذاب از دنیای بازی‌های استراتژیک است."
+ data-en="WORLD WAR is a strategy game that brings players into a world of country management, planning and competition across a world map. The project aims to deliver an engaging strategy gaming experience.">
+ WORLD WAR یک بازی استراتژیک است که بازیکنان را وارد فضایی مبتنی بر مدیریت کشورها، برنامه‌ریزی و رقابت در نقشه جهان می‌کند. هدف این پروژه ارائه تجربه‌ای جذاب از دنیای بازی‌های استراتژیک است.
+ </p>
+</section>
+
+<section>
+ <h2 class="title" data-fa="ویژگی‌های بازی" data-en="GAME FEATURES">ویژگی‌های بازی</h2>
+ <div class="line"></div>
+ <div class="cards">
+  <div class="card">
+   <h3 data-fa="نقشه جهان" data-en="WORLD MAP">نقشه جهان</h3>
+   <p data-fa="تجربه استراتژیک در بستر نقشه کشورهای جهان." data-en="A strategic experience across the world map.">تجربه استراتژیک در بستر نقشه کشورهای جهان.</p>
+  </div>
+  <div class="card">
+   <h3 data-fa="مدیریت کشورها" data-en="COUNTRY MANAGEMENT">مدیریت کشورها</h3>
+   <p data-fa="برنامه‌ریزی و تصمیم‌گیری برای پیشبرد بازی." data-en="Planning and decision-making to advance your game.">برنامه‌ریزی و تصمیم‌گیری برای پیشبرد بازی.</p>
+  </div>
+  <div class="card">
+   <h3 data-fa="رقابت استراتژیک" data-en="STRATEGIC COMPETITION">رقابت استراتژیک</h3>
+   <p data-fa="ساخت مسیر خود با انتخاب‌های هوشمندانه." data-en="Shape your path through strategic choices.">ساخت مسیر خود با انتخاب‌های هوشمندانه.</p>
+  </div>
+ </div>
+</section>
+
+<div class="channel">
+ <h2 class="title" data-fa="کانال رسمی روبیکا" data-en="OFFICIAL RUBIKA CHANNEL">کانال رسمی روبیکا</h2>
+ <p data-fa="برای دنبال کردن اخبار و اطلاعیه‌های رسمی بازی همراه ما باشید." data-en="Follow our official channel for game news and announcements.">
+ برای دنبال کردن اخبار و اطلاعیه‌های رسمی بازی همراه ما باشید.
+ </p>
+ <a href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener"> @Worldwar_rasmi </a>
+</div>
+
+<section>
+ <h2 class="title" data-fa="ارتباط با ما" data-en="CONTACT US">ارتباط با ما</h2>
+ <div class="line"></div>
+ <p data-fa="برای اطلاع از اخبار، اطلاعیه‌ها و ارتباط با مجموعه WORLD WAR از کانال رسمی روبیکا استفاده کنید."
+ data-en="For news, announcements and updates, follow the official WORLD WAR Rubika channel.">
+ برای اطلاع از اخبار، اطلاعیه‌ها و ارتباط با مجموعه WORLD WAR از کانال رسمی روبیکا استفاده کنید.
+ </p>
+</section>
+</main>
+
+<footer>
+ © 2026 WORLD WAR. All Rights Reserved.
+</footer>
+
+<script>
+let english=false;
+function changeLanguage(){
+ english=!english;
+ document.documentElement.lang=english?'en':'fa';
+ document.documentElement.dir=english?'ltr':'rtl';
+ document.getElementById('langBtn').textContent=english?'فارسی':'English';
+ document.querySelectorAll('[data-fa]').forEach(el=>{
+  el.textContent=english?el.dataset.en:el.dataset.fa;
+ });
+}
+</script>
+</body>
+</html>
