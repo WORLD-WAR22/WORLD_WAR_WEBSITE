@@ -6,13 +6,11 @@
 <meta name="theme-color" content="#090a0d">
 
 <title>بازی جنگ جهانی WORLD WAR | وب‌سایت رسمی</title>
-
-<meta name="description" content="وب‌سایت رسمی بازی جنگ جهانی WORLD WAR؛ یک بازی استراتژیک با نقشه جهان، مدیریت کشورها، رقابت، منابع و تصمیم‌گیری‌های راهبردی.">
-<meta name="keywords" content="بازی جنگ جهانی, سایت بازی جنگ جهانی, WORLD WAR, بازی استراتژیک, مدیریت کشورها">
-<meta name="author" content="MASTER DIGITAL">
+<meta name="description" content="وب‌سایت رسمی بازی جنگ جهانی WORLD WAR؛ بازی استراتژیک موبایلی با نقشه جهان، مدیریت کشورها، منابع و رقابت جهانی. دانلود نسخه اندروید بازی.">
+<meta name="keywords" content="بازی جنگ جهانی, دانلود بازی جنگ جهانی, WORLD WAR, بازی استراتژیک, بازی اندروید">
+<meta name="author" content="NR.DIJITAL">
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index, follow">
-
 <link rel="canonical" href="https://world-war22.github.io/WORLD_WAR_WEBSITE/">
 
 <meta property="og:title" content="بازی جنگ جهانی WORLD WAR | سایت رسمی">
@@ -22,12 +20,9 @@
 
 <style>
 :root{
- --bg:#08090c;
- --panel:#111319;
- --gold:#d8b46a;
- --gold2:#f2d89b;
- --muted:#a9abb3;
- --line:rgba(216,180,106,.22);
+ --bg:#08090c;--panel:#111319;
+ --gold:#d8b46a;--gold2:#f2d89b;
+ --muted:#a9abb3;--line:rgba(216,180,106,.22);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -56,6 +51,7 @@ button,input{font:inherit}
  border-radius:999px;padding:10px 18px;
  background:rgba(216,180,106,.08);
  color:var(--gold2);cursor:pointer;
+ display:inline-block;text-align:center;
 }
 .hero{
  position:relative;min-height:min(760px,88vh);
@@ -90,6 +86,7 @@ h1{
  color:#17130b;font-weight:bold;border:0;padding:12px 23px;
  box-shadow:0 8px 30px rgba(216,180,106,.18);
 }
+.gold-btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
 .outline-btn{padding:11px 20px}
 .section{width:min(1120px,88%);margin:auto;padding:75px 0}
 .section-kicker{color:var(--gold);font-size:11px;letter-spacing:3px}
@@ -126,6 +123,7 @@ h1{
  border-radius:18px;background:linear-gradient(145deg,#1d2029,#0b0c10);
  border:1px solid var(--line);color:var(--gold2);
  font-size:clamp(30px,6vw,58px);font-weight:900;letter-spacing:4px;
+ text-align:center;
 }
 .creator-name{font-size:clamp(24px,4vw,34px);font-weight:bold;color:#fff;margin:8px 0}
 .creator-role{color:var(--gold);font-size:13px}
@@ -205,9 +203,15 @@ footer strong{color:var(--gold)}
   <div class="eyebrow" data-fa="وب‌سایت رسمی بازی" data-en="OFFICIAL GAME WEBSITE">وب‌سایت رسمی بازی</div>
   <h1>WORLD WAR</h1>
   <h2 data-fa="جهانی از استراتژی و تصمیم‌گیری" data-en="A World of Strategy and Decisions">جهانی از استراتژی و تصمیم‌گیری</h2>
-  <p data-fa="وارد دنیایی شوید که هر تصمیم می‌تواند مسیر آینده کشور شما را تغییر دهد. مدیریت، برنامه‌ریزی و رقابت در یک تجربه استراتژیک." data-en="Enter a world where every decision can shape your country's future. Manage, plan and compete in a strategy experience.">وارد دنیایی شوید که هر تصمیم می‌تواند مسیر آینده کشور شما را تغییر دهد. مدیریت، برنامه‌ریزی و رقابت در یک تجربه استراتژیک.</p>
+  <p data-fa="وارد دنیایی شوید که هر تصمیم می‌تواند مسیر آینده کشور شما را تغییر دهد. مدیریت کشور، برنامه‌ریزی، منابع و رقابت جهانی در یک تجربه استراتژیک موبایلی." data-en="Enter a world where every decision can shape your country's future. Manage, plan, control resources and compete in a mobile strategy experience.">وارد دنیایی شوید که هر تصمیم می‌تواند مسیر آینده کشور شما را تغییر دهد. مدیریت کشور، برنامه‌ریزی، منابع و رقابت جهانی در یک تجربه استراتژیک موبایلی.</p>
   <div class="actions">
-   <button type="button" class="gold-btn" data-fa="دریافت بازی" data-en="Download Game">دریافت بازی</button>
+   <a class="gold-btn"
+      href="https://github.com/WORLD-WAR22/WORLD_WAR_APK/releases/download/build-118-1/worldwar-16.0-arm64-v8a-release.apk"
+      data-fa="دریافت بازی"
+      data-en="Download Game"
+      download>
+      دریافت بازی
+   </a>
    <a class="outline-btn" href="#about" data-fa="معرفی بازی" data-en="Discover the Game">معرفی بازی</a>
    <a class="outline-btn" href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener" data-fa="کانال رسمی روبیکا" data-en="Official Rubika">کانال رسمی روبیکا</a>
   </div>
@@ -218,7 +222,7 @@ footer strong{color:var(--gold)}
  <div class="section-kicker" data-fa="به دنیای بازی خوش آمدید" data-en="WELCOME TO THE GAME">به دنیای بازی خوش آمدید</div>
  <h2 class="section-title" data-fa="درباره بازی جنگ جهانی" data-en="ABOUT WORLD WAR">درباره بازی جنگ جهانی</h2>
  <div class="gold-rule"></div>
- <p class="description-text" data-fa="WORLD WAR یک بازی استراتژیک با محوریت نقشه جهان و مدیریت کشورهاست. در این بازی شما وارد فضایی می‌شوید که در آن برنامه‌ریزی، انتخاب‌های هوشمندانه و مدیریت منابع اهمیت زیادی دارند. هدف، ساختن مسیر پیشرفت کشور و رقابت با دیگر بازیکنان در یک دنیای پویاست. هر انتخاب می‌تواند فرصت تازه‌ای ایجاد کند یا مسیر بازی را تغییر دهد. از گسترش قلمرو و مدیریت اقتصاد تا تعامل با دیگر کشورها، هر بخش نیازمند تصمیم‌گیری و نگاه راهبردی است. WORLD WAR تلاش می‌کند تجربه‌ای جذاب از مدیریت و رقابت جهانی را در قالب یک بازی موبایلی ارائه کند." data-en="WORLD WAR is a strategy game centered on a world map and country management. Players enter a world where planning, smart choices and resource management matter. Build your country's progress and compete with others in a dynamic strategic environment. Every decision can create new opportunities or change the course of the game. From expanding territory and managing resources to interacting with other countries, each part requires strategic thinking. WORLD WAR aims to deliver an engaging global management and competition experience on mobile.">WORLD WAR یک بازی استراتژیک با محوریت نقشه جهان و مدیریت کشورهاست. در این بازی شما وارد فضایی می‌شوید که در آن برنامه‌ریزی، انتخاب‌های هوشمندانه و مدیریت منابع اهمیت زیادی دارند. هدف، ساختن مسیر پیشرفت کشور و رقابت با دیگر بازیکنان در یک دنیای پویاست. هر انتخاب می‌تواند فرصت تازه‌ای ایجاد کند یا مسیر بازی را تغییر دهد. از گسترش قلمرو و مدیریت اقتصاد تا تعامل با دیگر کشورها، هر بخش نیازمند تصمیم‌گیری و نگاه راهبردی است. WORLD WAR تلاش می‌کند تجربه‌ای جذاب از مدیریت و رقابت جهانی را در قالب یک بازی موبایلی ارائه کند.</p>
+ <p class="description-text" data-fa="WORLD WAR یک بازی استراتژیک با محوریت نقشه جهان و مدیریت کشورهاست. در این بازی شما وارد فضایی می‌شوید که در آن برنامه‌ریزی، انتخاب‌های هوشمندانه و مدیریت منابع اهمیت زیادی دارند. هدف، ساختن مسیر پیشرفت کشور و رقابت با دیگر بازیکنان در یک دنیای پویاست. هر انتخاب می‌تواند فرصت تازه‌ای ایجاد کند یا مسیر بازی را تغییر دهد. از گسترش قلمرو و مدیریت اقتصاد تا تعامل با دیگر کشورها، هر بخش نیازمند تصمیم‌گیری و نگاه راهبردی است. در WORLD WAR می‌توانید کشور موردنظر خود را انتخاب کنید، منابع را مدیریت کنید، برای توسعه و پیشرفت برنامه‌ریزی کنید و در فضای رقابتی بازی مسیر خود را بسازید. این پروژه با هدف ارائه تجربه‌ای جذاب از مدیریت و رقابت جهانی در قالب یک بازی موبایلی توسعه داده شده است." data-en="WORLD WAR is a strategy game centered on a world map and country management. Players enter a world where planning, smart choices and resource management matter. Build your country's progress and compete with others in a dynamic strategic environment. Every decision can create new opportunities or change the course of the game. From expanding territory and managing resources to interacting with other countries, each part requires strategic thinking. Choose a country, manage resources, plan development and build your own path in a competitive game world. The project aims to deliver an engaging global management and competition experience on mobile.">WORLD WAR یک بازی استراتژیک با محوریت نقشه جهان و مدیریت کشورهاست. در این بازی شما وارد فضایی می‌شوید که در آن برنامه‌ریزی، انتخاب‌های هوشمندانه و مدیریت منابع اهمیت زیادی دارند. هدف، ساختن مسیر پیشرفت کشور و رقابت با دیگر بازیکنان در یک دنیای پویاست. هر انتخاب می‌تواند فرصت تازه‌ای ایجاد کند یا مسیر بازی را تغییر دهد. از گسترش قلمرو و مدیریت اقتصاد تا تعامل با دیگر کشورها، هر بخش نیازمند تصمیم‌گیری و نگاه راهبردی است. در WORLD WAR می‌توانید کشور موردنظر خود را انتخاب کنید، منابع را مدیریت کنید، برای توسعه و پیشرفت برنامه‌ریزی کنید و در فضای رقابتی بازی مسیر خود را بسازید. این پروژه با هدف ارائه تجربه‌ای جذاب از مدیریت و رقابت جهانی در قالب یک بازی موبایلی توسعه داده شده است.</p>
 </section>
 
 <section class="section" id="features">
@@ -226,36 +230,12 @@ footer strong{color:var(--gold)}
  <h2 class="section-title" data-fa="ویژگی‌های بازی" data-en="GAME FEATURES">ویژگی‌های بازی</h2>
  <div class="gold-rule"></div>
  <div class="feature-grid">
-  <article class="feature">
-   <div class="feature-num">01 / MAP</div>
-   <h3 data-fa="نقشه جهان" data-en="World Map">نقشه جهان</h3>
-   <p data-fa="جهان بازی را روی نقشه کشورها تجربه کنید و موقعیت‌های مختلف را بررسی کنید." data-en="Explore the world through a map of countries and examine different positions.">جهان بازی را روی نقشه کشورها تجربه کنید و موقعیت‌های مختلف را بررسی کنید.</p>
-  </article>
-  <article class="feature">
-   <div class="feature-num">02 / CONTROL</div>
-   <h3 data-fa="مدیریت کشورها" data-en="Country Management">مدیریت کشورها</h3>
-   <p data-fa="برای توسعه و پیشرفت کشور خود برنامه‌ریزی و تصمیم‌گیری کنید." data-en="Plan and make decisions for your country's development.">برای توسعه و پیشرفت کشور خود برنامه‌ریزی و تصمیم‌گیری کنید.</p>
-  </article>
-  <article class="feature">
-   <div class="feature-num">03 / STRATEGY</div>
-   <h3 data-fa="رقابت استراتژیک" data-en="Strategic Competition">رقابت استراتژیک</h3>
-   <p data-fa="با انتخاب‌های حساب‌شده، مسیر اختصاصی خود را در بازی بسازید." data-en="Build your own path through thoughtful choices.">با انتخاب‌های حساب‌شده، مسیر اختصاصی خود را در بازی بسازید.</p>
-  </article>
-  <article class="feature">
-   <div class="feature-num">04 / RESOURCES</div>
-   <h3 data-fa="مدیریت منابع" data-en="Resource Management">مدیریت منابع</h3>
-   <p data-fa="منابع کشور را مدیریت کنید و برای آینده برنامه داشته باشید." data-en="Manage your country's resources and plan for the future.">منابع کشور را مدیریت کنید و برای آینده برنامه داشته باشید.</p>
-  </article>
-  <article class="feature">
-   <div class="feature-num">05 / DIPLOMACY</div>
-   <h3 data-fa="تعامل جهانی" data-en="Global Interaction">تعامل جهانی</h3>
-   <p data-fa="در دنیای بازی با دیگر کشورها و بازیکنان تعامل داشته باشید." data-en="Interact with other countries and players in the game world.">در دنیای بازی با دیگر کشورها و بازیکنان تعامل داشته باشید.</p>
-  </article>
-  <article class="feature">
-   <div class="feature-num">06 / PROGRESS</div>
-   <h3 data-fa="پیشرفت و توسعه" data-en="Growth & Progress">پیشرفت و توسعه</h3>
-   <p data-fa="با برنامه‌ریزی و مدیریت، مسیر پیشرفت خود را شکل دهید." data-en="Shape your progress through planning and management.">با برنامه‌ریزی و مدیریت، مسیر پیشرفت خود را شکل دهید.</p>
-  </article>
+  <article class="feature"><div class="feature-num">01 / MAP</div><h3 data-fa="نقشه جهان" data-en="World Map">نقشه جهان</h3><p data-fa="جهان بازی را روی نقشه کشورها تجربه کنید و موقعیت‌های مختلف را بررسی کنید." data-en="Explore the world through a map of countries and examine different positions.">جهان بازی را روی نقشه کشورها تجربه کنید و موقعیت‌های مختلف را بررسی کنید.</p></article>
+  <article class="feature"><div class="feature-num">02 / CONTROL</div><h3 data-fa="مدیریت کشورها" data-en="Country Management">مدیریت کشورها</h3><p data-fa="برای توسعه و پیشرفت کشور خود برنامه‌ریزی و تصمیم‌گیری کنید." data-en="Plan and make decisions for your country's development.">برای توسعه و پیشرفت کشور خود برنامه‌ریزی و تصمیم‌گیری کنید.</p></article>
+  <article class="feature"><div class="feature-num">03 / STRATEGY</div><h3 data-fa="رقابت استراتژیک" data-en="Strategic Competition">رقابت استراتژیک</h3><p data-fa="با انتخاب‌های حساب‌شده، مسیر اختصاصی خود را در بازی بسازید." data-en="Build your own path through thoughtful choices.">با انتخاب‌های حساب‌شده، مسیر اختصاصی خود را در بازی بسازید.</p></article>
+  <article class="feature"><div class="feature-num">04 / RESOURCES</div><h3 data-fa="مدیریت منابع" data-en="Resource Management">مدیریت منابع</h3><p data-fa="منابع کشور را مدیریت کنید و برای آینده برنامه داشته باشید." data-en="Manage your country's resources and plan for the future.">منابع کشور را مدیریت کنید و برای آینده برنامه داشته باشید.</p></article>
+  <article class="feature"><div class="feature-num">05 / DIPLOMACY</div><h3 data-fa="تعامل جهانی" data-en="Global Interaction">تعامل جهانی</h3><p data-fa="در دنیای بازی با دیگر کشورها و بازیکنان تعامل داشته باشید." data-en="Interact with other countries and players in the game world.">در دنیای بازی با دیگر کشورها و بازیکنان تعامل داشته باشید.</p></article>
+  <article class="feature"><div class="feature-num">06 / PROGRESS</div><h3 data-fa="پیشرفت و توسعه" data-en="Growth & Progress">پیشرفت و توسعه</h3><p data-fa="با برنامه‌ریزی و مدیریت، مسیر پیشرفت خود را شکل دهید." data-en="Shape your progress through planning and management.">با برنامه‌ریزی و مدیریت، مسیر پیشرفت خود را شکل دهید.</p></article>
  </div>
 </section>
 
@@ -264,13 +244,13 @@ footer strong{color:var(--gold)}
   <div>
    <div class="section-kicker" data-fa="پشت پروژه" data-en="BEHIND THE PROJECT">پشت پروژه</div>
    <h2 class="section-title" data-fa="گروه سازنده" data-en="DEVELOPMENT TEAM">گروه سازنده</h2>
-   <div class="creator-name">MASTER DIGITAL</div>
-   <div class="creator-role" data-fa="گروه سازنده مستر دیجیتال" data-en="MASTER DIGITAL DEVELOPMENT TEAM">گروه سازنده مستر دیجیتال</div>
-   <p class="creator-copy" data-fa="بازی WORLD WAR توسط گروه مستر دیجیتال توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است." data-en="WORLD WAR is developed by MASTER DIGITAL. The team leader is Shayan Shamli. The team's goal is to deliver an engaging and high-quality strategy gaming experience.">بازی WORLD WAR توسط گروه مستر دیجیتال توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است.</p>
+   <div class="creator-name">NR.DIJITAL</div>
+   <div class="creator-role" data-fa="گروه سازنده NR.DIJITAL" data-en="NR.DIJITAL DEVELOPMENT TEAM">گروه سازنده NR.DIJITAL</div>
+   <p class="creator-copy" data-fa="بازی WORLD WAR توسط گروه NR.DIJITAL توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است." data-en="WORLD WAR is developed by NR.DIJITAL. The team leader is Shayan Shamli. The team's goal is to deliver an engaging and high-quality strategy gaming experience.">بازی WORLD WAR توسط گروه NR.DIJITAL توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است.</p>
    <div class="creator-name" style="font-size:21px">شایان شملی</div>
    <div class="creator-role">TEAM LEADER · SHAYAN SHAMLI</div>
   </div>
-  <div class="creator-mark">MASTER<br>DIGITAL</div>
+  <div class="creator-mark">NR.<br>DIJITAL</div>
  </div>
 </section>
 
@@ -279,14 +259,11 @@ footer strong{color:var(--gold)}
  <h2 class="section-title" data-fa="کد هدیه بازی" data-en="GIFT CODE">کد هدیه بازی</h2>
  <div class="gold-rule"></div>
  <p class="section-lead" data-fa="در آینده می‌توانید با وارد کردن نام کاربری و کدهای هدیه معتبر، از جوایز ویژه بازی بهره‌مند شوید." data-en="In the future, you will be able to enter your username and valid gift codes to receive special game rewards.">در آینده می‌توانید با وارد کردن نام کاربری و کدهای هدیه معتبر، از جوایز ویژه بازی بهره‌مند شوید.</p>
-
  <form class="reward-box" id="rewardForm">
   <label for="username" data-fa="نام کاربری بازی" data-en="Game Username">نام کاربری بازی</label>
   <input id="username" type="text" placeholder="نام کاربری خود را وارد کنید" data-placeholder-fa="نام کاربری خود را وارد کنید" data-placeholder-en="Enter your username" autocomplete="username" required>
-
   <label for="giftcode" data-fa="کد هدیه" data-en="Gift Code">کد هدیه</label>
   <input id="giftcode" type="text" placeholder="کد هدیه را وارد کنید" data-placeholder-fa="کد هدیه را وارد کنید" data-placeholder-en="Enter your gift code" required>
-
   <button type="submit" class="gold-btn" data-fa="تأیید کد هدیه" data-en="Submit Gift Code">تأیید کد هدیه</button>
   <div class="notice" id="rewardMessage" data-fa="سامانه جوایز هنوز فعال نشده است؛ فعلاً هیچ کدی ثبت یا جایزه‌ای صادر نمی‌شود." data-en="The reward system is not active yet. No codes are registered and no rewards are issued at this time.">سامانه جوایز هنوز فعال نشده است؛ فعلاً هیچ کدی ثبت یا جایزه‌ای صادر نمی‌شود.</div>
  </form>
@@ -307,7 +284,7 @@ footer strong{color:var(--gold)}
  <div class="info-list">
   <p data-fa="نام بازی: WORLD WAR (جنگ جهانی)" data-en="Game name: WORLD WAR">نام بازی: WORLD WAR (جنگ جهانی)</p>
   <p data-fa="نوع بازی: استراتژیک" data-en="Genre: Strategy">نوع بازی: استراتژیک</p>
-  <p data-fa="گروه سازنده: MASTER DIGITAL" data-en="Development team: MASTER DIGITAL">گروه سازنده: MASTER DIGITAL</p>
+  <p data-fa="گروه سازنده: NR.DIJITAL" data-en="Development team: NR.DIJITAL">گروه سازنده: NR.DIJITAL</p>
   <p data-fa="سرگروه: شایان شملی" data-en="Team leader: Shayan Shamli">سرگروه: شایان شملی</p>
   <p data-fa="کانال رسمی: @Worldwar_rasmi" data-en="Official channel: @Worldwar_rasmi">کانال رسمی: @Worldwar_rasmi</p>
  </div>
