@@ -4,185 +4,78 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090a0d">
-
 <title>بازی جنگ جهانی WORLD WAR | وب‌سایت رسمی</title>
 <meta name="description" content="وب‌سایت رسمی بازی جنگ جهانی WORLD WAR؛ بازی استراتژیک موبایلی با نقشه جهان، مدیریت کشورها، منابع و رقابت جهانی. دانلود نسخه اندروید بازی.">
 <meta name="keywords" content="بازی جنگ جهانی, دانلود بازی جنگ جهانی, WORLD WAR, بازی استراتژیک, بازی اندروید">
-<meta name="author" content="NR.DIJITAL">
+<meta name="author" content="MR.DIJITAL">
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index, follow">
 <link rel="canonical" href="https://world-war22.github.io/WORLD_WAR_WEBSITE/">
-
 <meta property="og:title" content="بازی جنگ جهانی WORLD WAR | سایت رسمی">
 <meta property="og:description" content="به دنیای WORLD WAR خوش آمدید؛ تجربه‌ای استراتژیک در نقشه جهان.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://world-war22.github.io/WORLD_WAR_WEBSITE/">
-
 <style>
-:root{
- --bg:#08090c;--panel:#111319;
- --gold:#d8b46a;--gold2:#f2d89b;
- --muted:#a9abb3;--line:rgba(216,180,106,.22);
-}
+:root{--bg:#08090c;--panel:#111319;--gold:#d8b46a;--gold2:#f2d89b;--muted:#a9abb3;--line:rgba(216,180,106,.22)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--bg);color:#f5f2eb;
- font-family:Tahoma,Arial,sans-serif;line-height:1.9;
-}
+body{margin:0;background:var(--bg);color:#f5f2eb;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
 a{color:inherit;text-decoration:none}
 button,input{font:inherit}
-.site-header{
- position:sticky;top:0;z-index:20;
- display:flex;align-items:center;justify-content:space-between;
- gap:18px;padding:15px clamp(18px,6vw,82px);
- background:rgba(8,9,12,.92);
- backdrop-filter:blur(16px);
- border-bottom:1px solid var(--line);
-}
-.brand{
- font-size:clamp(19px,3vw,26px);font-weight:900;
- letter-spacing:3px;color:var(--gold2);white-space:nowrap;
-}
+.site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px clamp(18px,6vw,82px);background:rgba(8,9,12,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{font-size:clamp(19px,3vw,26px);font-weight:900;letter-spacing:3px;color:var(--gold2);white-space:nowrap}
 .nav{display:flex;align-items:center;gap:22px;color:#d1d1d1;font-size:13px}
 .nav a:hover{color:var(--gold2)}
-.lang-btn,.outline-btn,.gold-btn{
- border:1px solid rgba(216,180,106,.55);
- border-radius:999px;padding:10px 18px;
- background:rgba(216,180,106,.08);
- color:var(--gold2);cursor:pointer;
- display:inline-block;text-align:center;
-}
-.hero{
- position:relative;min-height:min(760px,88vh);
- display:flex;align-items:center;overflow:hidden;
- border-bottom:1px solid var(--line);background:#101116;
-}
-.hero:before{
- content:"";position:absolute;inset:0;
- background:linear-gradient(90deg,rgba(6,7,10,.98),rgba(6,7,10,.8) 38%,rgba(6,7,10,.15) 100%),
- linear-gradient(0deg,rgba(6,7,10,.7),transparent 40%);
- z-index:1;
-}
-.hero-art{
- position:absolute;inset:0;width:100%;height:100%;
- object-fit:cover;object-position:center 36%;opacity:.94;
-}
-.hero-content{
- position:relative;z-index:2;width:min(620px,88%);
- margin-inline-start:clamp(22px,8vw,120px);padding:90px 0;
-}
+.lang-btn,.outline-btn,.gold-btn{border:1px solid rgba(216,180,106,.55);border-radius:999px;padding:10px 18px;background:rgba(216,180,106,.08);color:var(--gold2);cursor:pointer;display:inline-block;text-align:center}
+.hero{position:relative;min-height:min(760px,88vh);display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:#101116}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,7,10,.98),rgba(6,7,10,.8) 38%,rgba(6,7,10,.15) 100%),linear-gradient(0deg,rgba(6,7,10,.7),transparent 40%);z-index:1}
+.hero-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 36%;opacity:.94}
+.hero-content{position:relative;z-index:2;width:min(620px,88%);margin-inline-start:clamp(22px,8vw,120px);padding:90px 0}
 .eyebrow{color:var(--gold2);font-size:12px;letter-spacing:2px}
-h1{
- font-size:clamp(48px,9vw,92px);line-height:1.12;
- letter-spacing:4px;color:var(--gold2);margin:18px 0;
- text-shadow:0 8px 40px #000;
-}
+h1{font-size:clamp(48px,9vw,92px);line-height:1.12;letter-spacing:4px;color:var(--gold2);margin:18px 0;text-shadow:0 8px 40px #000}
 .hero h2{font-size:clamp(18px,3vw,25px);font-weight:500}
 .hero p{color:#d0d0d0;max-width:510px;font-size:15px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.gold-btn{
- background:linear-gradient(135deg,#f0d493,#b98a3e);
- color:#17130b;font-weight:bold;border:0;padding:12px 23px;
- box-shadow:0 8px 30px rgba(216,180,106,.18);
-}
+.gold-btn{background:linear-gradient(135deg,#f0d493,#b98a3e);color:#17130b;font-weight:bold;border:0;padding:12px 23px;box-shadow:0 8px 30px rgba(216,180,106,.18)}
 .gold-btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
 .outline-btn{padding:11px 20px}
 .section{width:min(1120px,88%);margin:auto;padding:75px 0}
 .section-kicker{color:var(--gold);font-size:11px;letter-spacing:3px}
 .section-title{font-size:clamp(25px,4vw,36px);color:var(--gold2);margin:8px 0 12px}
 .section-lead{max-width:850px;color:#b9bbc2;margin:0}
-.gold-rule{
- width:72px;height:2px;
- background:linear-gradient(90deg,var(--gold2),transparent);
- margin:17px 0 28px;
-}
+.gold-rule{width:72px;height:2px;background:linear-gradient(90deg,var(--gold2),transparent);margin:17px 0 28px}
 .description-text{color:#b9bbc2;font-size:14px;line-height:2.3}
-.feature-grid{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:18px;margin-top:30px;
-}
-.feature{
- background:linear-gradient(145deg,#171a22,#0e1015);
- border:1px solid var(--line);border-radius:18px;
- padding:25px;transition:.25s;
-}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.feature{background:linear-gradient(145deg,#171a22,#0e1015);border:1px solid var(--line);border-radius:18px;padding:25px;transition:.25s}
 .feature:hover{transform:translateY(-5px);border-color:var(--gold2)}
 .feature-num{font-size:12px;color:var(--gold);letter-spacing:2px}
 .feature h3{color:var(--gold2);margin:10px 0 5px;font-size:18px}
 .feature p{color:#aeb0b7;font-size:13px;margin:0}
-.creator-wrap{
- display:grid;grid-template-columns:1fr 1fr;gap:30px;
- align-items:center;
- background:radial-gradient(circle at 85% 20%,rgba(216,180,106,.12),transparent 42%),#101218;
- border:1px solid var(--line);border-radius:24px;
- padding:clamp(24px,5vw,52px);
-}
-.creator-mark{
- width:100%;aspect-ratio:1.25;display:grid;place-items:center;
- border-radius:18px;background:linear-gradient(145deg,#1d2029,#0b0c10);
- border:1px solid var(--line);color:var(--gold2);
- font-size:clamp(30px,6vw,58px);font-weight:900;letter-spacing:4px;
- text-align:center;
-}
+.creator-wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:radial-gradient(circle at 85% 20%,rgba(216,180,106,.12),transparent 42%),#101218;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,52px)}
+.creator-mark{width:100%;aspect-ratio:1.25;display:grid;place-items:center;border-radius:18px;background:linear-gradient(145deg,#1d2029,#0b0c10);border:1px solid var(--line);color:var(--gold2);font-size:clamp(30px,6vw,58px);font-weight:900;letter-spacing:4px;text-align:center}
 .creator-name{font-size:clamp(24px,4vw,34px);font-weight:bold;color:#fff;margin:8px 0}
 .creator-role{color:var(--gold);font-size:13px}
 .creator-copy{color:#b8bac1;font-size:14px}
-.reward-box{
- max-width:650px;margin:30px auto 0;
- padding:30px;background:linear-gradient(145deg,#171a22,#0d0f14);
- border:1px solid var(--line);border-radius:22px;
-}
+.reward-box{max-width:650px;margin:30px auto 0;padding:30px;background:linear-gradient(145deg,#171a22,#0d0f14);border:1px solid var(--line);border-radius:22px}
 .reward-box label{display:block;color:var(--gold2);font-size:13px;margin:15px 0 7px}
-.reward-box input{
- width:100%;padding:14px 15px;border-radius:12px;
- border:1px solid rgba(216,180,106,.3);
- background:#090b10;color:#fff;outline:none;
-}
+.reward-box input{width:100%;padding:14px 15px;border-radius:12px;border:1px solid rgba(216,180,106,.3);background:#090b10;color:#fff;outline:none}
 .reward-box input:focus{border-color:var(--gold2)}
 .reward-box button{width:100%;margin-top:22px}
-.notice{
- margin-top:17px;padding:13px;border-radius:12px;
- background:rgba(216,180,106,.08);
- color:#e4d1a5;font-size:12px;text-align:center;
-}
-.channel{
- margin-top:30px;padding:42px 25px;text-align:center;
- border:1px solid var(--line);border-radius:20px;
- background:linear-gradient(120deg,#17130d,#101116);
-}
+.notice{margin-top:17px;padding:13px;border-radius:12px;background:rgba(216,180,106,.08);color:#e4d1a5;font-size:12px;text-align:center}
+.channel{margin-top:30px;padding:42px 25px;text-align:center;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,#17130d,#101116)}
 .channel h2{color:var(--gold2);margin:0 0 8px}
 .channel p{color:#b8bac1;margin:0}
-.channel-link{
- display:inline-block;margin-top:18px;padding:10px 24px;
- border-radius:999px;background:var(--gold2);
- color:#15110a;font-weight:bold;
-}
+.channel-link{display:inline-block;margin-top:18px;padding:10px 24px;border-radius:999px;background:var(--gold2);color:#15110a;font-weight:bold}
 .info-list{color:#b8bac1;font-size:14px;line-height:2.3}
-footer{
- padding:25px;text-align:center;color:#777;font-size:12px;
- border-top:1px solid var(--line);
-}
+footer{padding:25px;text-align:center;color:#777;font-size:12px;border-top:1px solid var(--line)}
 footer strong{color:var(--gold)}
-@media(max-width:760px){
- .nav{display:none}
- .hero{min-height:720px;align-items:flex-end}
- .hero:before{
-  background:linear-gradient(0deg,rgba(5,6,9,.98),rgba(5,6,9,.83) 38%,rgba(5,6,9,.1));
- }
- .hero-art{object-position:58% top}
- .hero-content{margin:0 auto;width:88%;padding:260px 0 55px}
- .feature-grid{grid-template-columns:1fr}
- .creator-wrap{grid-template-columns:1fr}
- .creator-mark{aspect-ratio:2.1}
-}
+@media(max-width:760px){.nav{display:none}.hero{min-height:720px;align-items:flex-end}.hero:before{background:linear-gradient(0deg,rgba(5,6,9,.98),rgba(5,6,9,.83) 38%,rgba(5,6,9,.1))}.hero-art{object-position:58% top}.hero-content{margin:0 auto;width:88%;padding:260px 0 55px}.feature-grid{grid-template-columns:1fr}.creator-wrap{grid-template-columns:1fr}.creator-mark{aspect-ratio:2.1}}
 [dir="ltr"] .hero-content{text-align:left}
 [dir="ltr"] .section{text-align:left}
 [dir="ltr"] .gold-rule{margin-left:0;margin-right:auto}
 [dir="ltr"] .creator-wrap{text-align:left}
 </style>
 </head>
-
 <body>
 <header class="site-header">
  <a class="brand" href="#">WORLD WAR</a>
@@ -195,7 +88,6 @@ footer strong{color:var(--gold)}
  </nav>
  <button class="lang-btn" onclick="changeLanguage()" id="langBtn">English</button>
 </header>
-
 <main>
 <section class="hero">
  <img class="hero-art" src="hero-soldier.png" alt="شخصیت خیالی بازی WORLD WAR">
@@ -205,26 +97,18 @@ footer strong{color:var(--gold)}
   <h2 data-fa="جهانی از استراتژی و تصمیم‌گیری" data-en="A World of Strategy and Decisions">جهانی از استراتژی و تصمیم‌گیری</h2>
   <p data-fa="وارد دنیایی شوید که هر تصمیم می‌تواند مسیر آینده کشور شما را تغییر دهد. مدیریت کشور، برنامه‌ریزی، منابع و رقابت جهانی در یک تجربه استراتژیک موبایلی." data-en="Enter a world where every decision can shape your country's future. Manage, plan, control resources and compete in a mobile strategy experience.">وارد دنیایی شوید که هر تصمیم می‌تواند مسیر آینده کشور شما را تغییر دهد. مدیریت کشور، برنامه‌ریزی، منابع و رقابت جهانی در یک تجربه استراتژیک موبایلی.</p>
   <div class="actions">
-   <a class="gold-btn"
-      href="https://github.com/WORLD-WAR22/WORLD_WAR_APK/releases/download/build-118-1/worldwar-16.0-arm64-v8a-release.apk"
-      data-fa="دریافت بازی"
-      data-en="Download Game"
-      download>
-      دریافت بازی
-   </a>
+   <a class="gold-btn" href="https://github.com/WORLD-WAR22/WORLD_WAR_APK/releases/download/build-119-1/worldwar-16.0-arm64-v8a-release.apk" data-fa="دریافت بازی" data-en="Download Game" download>دریافت بازی</a>
    <a class="outline-btn" href="#about" data-fa="معرفی بازی" data-en="Discover the Game">معرفی بازی</a>
    <a class="outline-btn" href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener" data-fa="کانال رسمی روبیکا" data-en="Official Rubika">کانال رسمی روبیکا</a>
   </div>
  </div>
 </section>
-
 <section class="section" id="about">
  <div class="section-kicker" data-fa="به دنیای بازی خوش آمدید" data-en="WELCOME TO THE GAME">به دنیای بازی خوش آمدید</div>
  <h2 class="section-title" data-fa="درباره بازی جنگ جهانی" data-en="ABOUT WORLD WAR">درباره بازی جنگ جهانی</h2>
  <div class="gold-rule"></div>
  <p class="description-text" data-fa="WORLD WAR یک بازی استراتژیک با محوریت نقشه جهان و مدیریت کشورهاست. در این بازی شما وارد فضایی می‌شوید که در آن برنامه‌ریزی، انتخاب‌های هوشمندانه و مدیریت منابع اهمیت زیادی دارند. هدف، ساختن مسیر پیشرفت کشور و رقابت با دیگر بازیکنان در یک دنیای پویاست. هر انتخاب می‌تواند فرصت تازه‌ای ایجاد کند یا مسیر بازی را تغییر دهد. از گسترش قلمرو و مدیریت اقتصاد تا تعامل با دیگر کشورها، هر بخش نیازمند تصمیم‌گیری و نگاه راهبردی است. در WORLD WAR می‌توانید کشور موردنظر خود را انتخاب کنید، منابع را مدیریت کنید، برای توسعه و پیشرفت برنامه‌ریزی کنید و در فضای رقابتی بازی مسیر خود را بسازید. این پروژه با هدف ارائه تجربه‌ای جذاب از مدیریت و رقابت جهانی در قالب یک بازی موبایلی توسعه داده شده است." data-en="WORLD WAR is a strategy game centered on a world map and country management. Players enter a world where planning, smart choices and resource management matter. Build your country's progress and compete with others in a dynamic strategic environment. Every decision can create new opportunities or change the course of the game. From expanding territory and managing resources to interacting with other countries, each part requires strategic thinking. Choose a country, manage resources, plan development and build your own path in a competitive game world. The project aims to deliver an engaging global management and competition experience on mobile.">WORLD WAR یک بازی استراتژیک با محوریت نقشه جهان و مدیریت کشورهاست. در این بازی شما وارد فضایی می‌شوید که در آن برنامه‌ریزی، انتخاب‌های هوشمندانه و مدیریت منابع اهمیت زیادی دارند. هدف، ساختن مسیر پیشرفت کشور و رقابت با دیگر بازیکنان در یک دنیای پویاست. هر انتخاب می‌تواند فرصت تازه‌ای ایجاد کند یا مسیر بازی را تغییر دهد. از گسترش قلمرو و مدیریت اقتصاد تا تعامل با دیگر کشورها، هر بخش نیازمند تصمیم‌گیری و نگاه راهبردی است. در WORLD WAR می‌توانید کشور موردنظر خود را انتخاب کنید، منابع را مدیریت کنید، برای توسعه و پیشرفت برنامه‌ریزی کنید و در فضای رقابتی بازی مسیر خود را بسازید. این پروژه با هدف ارائه تجربه‌ای جذاب از مدیریت و رقابت جهانی در قالب یک بازی موبایلی توسعه داده شده است.</p>
 </section>
-
 <section class="section" id="features">
  <div class="section-kicker" data-fa="جزئیات و امکانات" data-en="DETAILS & FEATURES">جزئیات و امکانات</div>
  <h2 class="section-title" data-fa="ویژگی‌های بازی" data-en="GAME FEATURES">ویژگی‌های بازی</h2>
@@ -238,22 +122,20 @@ footer strong{color:var(--gold)}
   <article class="feature"><div class="feature-num">06 / PROGRESS</div><h3 data-fa="پیشرفت و توسعه" data-en="Growth & Progress">پیشرفت و توسعه</h3><p data-fa="با برنامه‌ریزی و مدیریت، مسیر پیشرفت خود را شکل دهید." data-en="Shape your progress through planning and management.">با برنامه‌ریزی و مدیریت، مسیر پیشرفت خود را شکل دهید.</p></article>
  </div>
 </section>
-
 <section class="section" id="creator">
  <div class="creator-wrap">
   <div>
    <div class="section-kicker" data-fa="پشت پروژه" data-en="BEHIND THE PROJECT">پشت پروژه</div>
    <h2 class="section-title" data-fa="گروه سازنده" data-en="DEVELOPMENT TEAM">گروه سازنده</h2>
-   <div class="creator-name">NR.DIJITAL</div>
-   <div class="creator-role" data-fa="گروه سازنده NR.DIJITAL" data-en="NR.DIJITAL DEVELOPMENT TEAM">گروه سازنده NR.DIJITAL</div>
-   <p class="creator-copy" data-fa="بازی WORLD WAR توسط گروه NR.DIJITAL توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است." data-en="WORLD WAR is developed by NR.DIJITAL. The team leader is Shayan Shamli. The team's goal is to deliver an engaging and high-quality strategy gaming experience.">بازی WORLD WAR توسط گروه NR.DIJITAL توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است.</p>
+   <div class="creator-name">MR.DIJITAL</div>
+   <div class="creator-role" data-fa="گروه سازنده MR.DIJITAL" data-en="MR.DIJITAL DEVELOPMENT TEAM">گروه سازنده MR.DIJITAL</div>
+   <p class="creator-copy" data-fa="بازی WORLD WAR توسط گروه MR.DIJITAL توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است." data-en="WORLD WAR is developed by MR.DIJITAL. The team leader is Shayan Shamli. The team's goal is to deliver an engaging and high-quality strategy gaming experience.">بازی WORLD WAR توسط گروه MR.DIJITAL توسعه داده می‌شود. سرگروه این مجموعه شایان شملی است. هدف این گروه ارائه تجربه‌ای جذاب و باکیفیت در دنیای بازی‌های استراتژیک است.</p>
    <div class="creator-name" style="font-size:21px">شایان شملی</div>
    <div class="creator-role">TEAM LEADER · SHAYAN SHAMLI</div>
   </div>
-  <div class="creator-mark">NR.<br>DIJITAL</div>
+  <div class="creator-mark">MR.<br>DIJITAL</div>
  </div>
 </section>
-
 <section class="section" id="rewards">
  <div class="section-kicker" data-fa="مرکز جوایز" data-en="REWARD CENTER">مرکز جوایز</div>
  <h2 class="section-title" data-fa="کد هدیه بازی" data-en="GIFT CODE">کد هدیه بازی</h2>
@@ -268,7 +150,6 @@ footer strong{color:var(--gold)}
   <div class="notice" id="rewardMessage" data-fa="سامانه جوایز هنوز فعال نشده است؛ فعلاً هیچ کدی ثبت یا جایزه‌ای صادر نمی‌شود." data-en="The reward system is not active yet. No codes are registered and no rewards are issued at this time.">سامانه جوایز هنوز فعال نشده است؛ فعلاً هیچ کدی ثبت یا جایزه‌ای صادر نمی‌شود.</div>
  </form>
 </section>
-
 <section class="section" id="support">
  <div class="channel">
   <h2 data-fa="پشتیبانی و کانال رسمی" data-en="SUPPORT & OFFICIAL CHANNEL">پشتیبانی و کانال رسمی</h2>
@@ -276,7 +157,6 @@ footer strong{color:var(--gold)}
   <a class="channel-link" href="https://rubika.ir/Worldwar_rasmi" target="_blank" rel="noopener">◈ @Worldwar_rasmi</a>
  </div>
 </section>
-
 <section class="section" id="info">
  <div class="section-kicker" data-fa="اطلاعات رسمی" data-en="OFFICIAL INFORMATION">اطلاعات رسمی</div>
  <h2 class="section-title" data-fa="اطلاعات پروژه" data-en="PROJECT INFORMATION">اطلاعات پروژه</h2>
@@ -284,36 +164,30 @@ footer strong{color:var(--gold)}
  <div class="info-list">
   <p data-fa="نام بازی: WORLD WAR (جنگ جهانی)" data-en="Game name: WORLD WAR">نام بازی: WORLD WAR (جنگ جهانی)</p>
   <p data-fa="نوع بازی: استراتژیک" data-en="Genre: Strategy">نوع بازی: استراتژیک</p>
-  <p data-fa="گروه سازنده: NR.DIJITAL" data-en="Development team: NR.DIJITAL">گروه سازنده: NR.DIJITAL</p>
+  <p data-fa="گروه سازنده: MR.DIJITAL" data-en="Development team: MR.DIJITAL">گروه سازنده: MR.DIJITAL</p>
   <p data-fa="سرگروه: شایان شملی" data-en="Team leader: Shayan Shamli">سرگروه: شایان شملی</p>
   <p data-fa="کانال رسمی: @Worldwar_rasmi" data-en="Official channel: @Worldwar_rasmi">کانال رسمی: @Worldwar_rasmi</p>
  </div>
 </section>
 </main>
-
 <footer>
  © 2026 <strong>WORLD WAR</strong> ·
  <span data-fa="تمام حقوق محفوظ است." data-en="All rights reserved.">تمام حقوق محفوظ است.</span>
 </footer>
-
 <script>
 let english=false;
-
 function changeLanguage(){
  english=!english;
  document.documentElement.lang=english?'en':'fa';
  document.documentElement.dir=english?'ltr':'rtl';
  document.getElementById('langBtn').textContent=english?'فارسی':'English';
-
  document.querySelectorAll('[data-fa][data-en]').forEach(el=>{
   el.textContent=english?el.dataset.en:el.dataset.fa;
  });
-
  document.querySelectorAll('[data-placeholder-fa]').forEach(el=>{
   el.placeholder=english?el.dataset.placeholderEn:el.dataset.placeholderFa;
  });
 }
-
 document.getElementById('rewardForm').addEventListener('submit',function(e){
  e.preventDefault();
  const message=document.getElementById('rewardMessage');
@@ -324,4 +198,3 @@ document.getElementById('rewardForm').addEventListener('submit',function(e){
 </script>
 </body>
 </html>
-
